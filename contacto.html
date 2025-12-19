@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daredevil - Contacto</title>
+
+    <link rel="icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+
+<body class="pagina-contacto">
+<header>
+    <div class="container">
+        <a href="./index.html">
+            <img src="./img/marvel-studios-logo.png" alt="Logo" width="180">
+        </a>
+        <nav>
+            <a href="./index.html">INICIO</a>
+            <a href="./serie.html">SERIE</a>
+            <a href="./elenco.html">ELENCO</a>
+            <a href="./temporadas.html">TEMPORADAS</a>
+            <a href="./curiosidades.html">CURIOSIDADES</a>
+            <a href="./contacto.html" class="activo">CONTACTO</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section id="contacto-section">
+        <div class="container contacto-centro">
+
+            <div class="card-contacto">
+                <h2>SUSCRIBITE AL NEWSLETTER Y ENTERATE<br>TODAS LAS NOVEDADES</h2>
+
+                <form action="./confirmacion.html" method="get" class="form-contacto">
+                    
+                    <div class="campo-form">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="apellido">Apellido</label>
+                        <input type="text" id="apellido" name="apellido" placeholder="Apellido" required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="email">Mail</label>
+                        <input type="email" id="email" name="email" placeholder="nombre@ejemplo.com" required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="mensaje">Mensaje (opcional)</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Mensaje (opcional)"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-enviar">ENVIAR</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>&copy; Daredevil 2025 - ALÍ NAHIR</p>
+    </div>
+</footer>
+
+</body>
+</html>
